@@ -1,17 +1,17 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        /*if(x<0 || (x%10==0 & x!=0)){ return false;}
+        if(x<0 || (x%10==0 & x!=0)){ return false;}
         int reversed_no=0;
         while(x>reversed_no){
             reversed_no=reversed_no*10+ x%10;
             x/=10;
         }
-        return(x==reversed_no || x==reversed_no/10);*/
-        String s=String.valueOf(x);
+        return(x==reversed_no || x==reversed_no/10);
+        /*String s=String.valueOf(x);
         int n=s.length();
         for(int i=0;i<n/2;i++){
             if(s.charAt(i)!=s.charAt(n-i-1)){return false;}
         }
-        return true;
+        return true;*/
     }
 }
