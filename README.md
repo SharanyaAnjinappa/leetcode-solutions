@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0204-count-primes](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0258-add-digits) |
 | [0371-sum-of-two-integers](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -403,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0204-count-primes) |
 | [1291-sequential-digits](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/1291-sequential-digits) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -414,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -717,4 +721,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SharanyaAnjinappa/new-repository-leetcode-solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
