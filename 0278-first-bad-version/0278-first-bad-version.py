@@ -3,15 +3,10 @@
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        a = 1
-        b = n
-
-        while a < b:
-            c = (a + b) // 2
-
-            if isBadVersion(c):
-                b = c
-            else:
-                a = c + 1
-
-        return a
+        l,r=0,n-1
+        while l<=r:
+            m=(l+r)//2
+            if isBadVersion(m):
+                r=m-1
+            else: l=m+1
+        return l
